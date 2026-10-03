@@ -1,0 +1,989 @@
+{
+  "format": "moodpy-generators-catalog-v1",
+  "original_commit": "64ce3cffaca9f34d010dfacd587f3ded803a8bd7",
+  "entries": [
+    {
+      "original": "2019-2_MAN_MOODPY_101_PROPORCIONES-DIRECTAS.ipynb",
+      "path": "archive/mathematics/algebra/2019-2_MAN_MOODPY_101_PROPORCIONES-DIRECTAS.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "direct-proportion"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "a2ba992271c15277d4b03ffc7ae13b3a7be8352f6a110396c7a679e04f128fa5",
+      "head_sha256": "a2ba992271c15277d4b03ffc7ae13b3a7be8352f6a110396c7a679e04f128fa5",
+      "preserved_worktree_sha256": "9bf86178616193c749073f3f4764bf379846ad32fc2fa1ffed65c71d307429c8"
+    },
+    {
+      "original": "303-1 Transformada Inversa I-checkpoint.ipynb",
+      "path": "archive/scaffolds/303-1 Transformada Inversa I-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "a5e7a85aaed908d0cf22f4b82af860dff137c7a4b14d919748d162815dff99f2",
+      "head_sha256": "a5e7a85aaed908d0cf22f4b82af860dff137c7a4b14d919748d162815dff99f2",
+      "preserved_worktree_sha256": "88e7905df927875d3fe063d10d5d8106786805f8060455375fc2eed86b8f121f"
+    },
+    {
+      "original": "303-2 Transformada Inversa II-checkpoint.ipynb",
+      "path": "archive/mathematics/laplace/303-2 Transformada Inversa II-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "laplace-poly-exp"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "6169ef9fcff6bc6509f01217c46d3961d4f86ce8657115e333e4faca8e7a8216",
+      "head_sha256": "6169ef9fcff6bc6509f01217c46d3961d4f86ce8657115e333e4faca8e7a8216",
+      "preserved_worktree_sha256": "9c43effc4b8aa95bebdd7cfe488bdf4796f6e712a028adf546b89a267084d02d"
+    },
+    {
+      "original": "303-3 Transformada Inversa III-checkpoint.ipynb",
+      "path": "archive/mathematics/laplace/303-3 Transformada Inversa III-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "laplace-damped-trig"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "62b5579183c9bcf9d27d29272ad8292f6e1a4d61c5e27d14b89b93b1b78f5745",
+      "head_sha256": "62b5579183c9bcf9d27d29272ad8292f6e1a4d61c5e27d14b89b93b1b78f5745",
+      "preserved_worktree_sha256": "d9af446ac598c0bb250462a82bb4872cc31120f6d741ea775fcd0bb643498aae"
+    },
+    {
+      "original": "Bayes.ipynb",
+      "path": "archive/scratch/Bayes.ipynb",
+      "status": "scratch",
+      "recipes": [],
+      "reason": "Exploratory calculation or manual test without a complete quiz generator; preserved as a historical reference.",
+      "normalized_sha256": "106e1769f829b962b521d3a11afe875beb48ff0f3c069771d89b6cc6c8f5a2bc",
+      "head_sha256": "106e1769f829b962b521d3a11afe875beb48ff0f3c069771d89b6cc6c8f5a2bc",
+      "preserved_worktree_sha256": "5bf6dfdf91d04062e4d188854a6c423b22ebdc3c8db531923b27166ea8d25e5c"
+    },
+    {
+      "original": "EDO 203 Segundo Orden (Homogéneas)-checkpoint.ipynb",
+      "path": "archive/mathematics/differential-equations/EDO 203 Segundo Orden (Homogéneas)-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "ode-homogeneous"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "a32f5aad9eca8b1eb8735ddaf5cff84f11d3e0dfaa27728c5dde1113e77796b2",
+      "head_sha256": "a32f5aad9eca8b1eb8735ddaf5cff84f11d3e0dfaa27728c5dde1113e77796b2",
+      "preserved_worktree_sha256": "c54cdea78964cc8091d8066590ac89c8a3423ab2c3ecae6528df45abb495f539"
+    },
+    {
+      "original": "Ejercicio 1.ipynb",
+      "path": "archive/mathematics/algebra/Ejercicio 1.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "recurrence"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "1a5bec32f0db8cba51cc16306432a625e58989247890ff87862d0469045fab6f",
+      "head_sha256": "1a5bec32f0db8cba51cc16306432a625e58989247890ff87862d0469045fab6f",
+      "preserved_worktree_sha256": "232af30d09f87c9c7254e7410c744461ce5db08de288d133cd4f521cca681053"
+    },
+    {
+      "original": "Ejercicio 10.ipynb",
+      "path": "archive/mathematics/algebra/Ejercicio 10.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "recurrence"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "0df743fba1afff76d51346f590c910662f6d62a6403e6ea0c3addc7b4996f972",
+      "head_sha256": "0df743fba1afff76d51346f590c910662f6d62a6403e6ea0c3addc7b4996f972",
+      "preserved_worktree_sha256": "fa90563e6352b6736c07908e3722bf98ea7bacfc56da427e6645563d4e8320b6"
+    },
+    {
+      "original": "Ejercicio+1.ipynb",
+      "path": "archive/scratch/Ejercicio+1.ipynb",
+      "status": "scratch",
+      "recipes": [],
+      "reason": "Exploratory calculation or manual test without a complete quiz generator; preserved as a historical reference.",
+      "normalized_sha256": "f147c8adeda5e363490e46fcf0d5a462abf7272ae3171301314590fcdce2ee7a",
+      "head_sha256": "f147c8adeda5e363490e46fcf0d5a462abf7272ae3171301314590fcdce2ee7a",
+      "preserved_worktree_sha256": "c882799956ee038daa07edbfa7de5d80701fd550d926586657769951bb0803d5"
+    },
+    {
+      "original": "MB0405 Cramer 2x2-checkpoint.ipynb",
+      "path": "archive/mathematics/algebra/MB0405 Cramer 2x2-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "cramer-2"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "e9a9fc5dcad2b071918032c6cc0126024ab603bce9d6748d44adf0854f87fbae",
+      "head_sha256": "e9a9fc5dcad2b071918032c6cc0126024ab603bce9d6748d44adf0854f87fbae",
+      "preserved_worktree_sha256": "8435bd5221f4710056d4d25957103c48568cd8f6843681c58c6cb5b338baf7a4"
+    },
+    {
+      "original": "MB0406 Cramer 3x3-checkpoint.ipynb",
+      "path": "archive/mathematics/algebra/MB0406 Cramer 3x3-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "cramer-3"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "b8a64d9c507b438f8bbe9a4f75fac5f1ff332179b20fb22e82cab5f35b53b747",
+      "head_sha256": "b8a64d9c507b438f8bbe9a4f75fac5f1ff332179b20fb22e82cab5f35b53b747",
+      "preserved_worktree_sha256": "44b2159934382fcede2a0947cd543cdfa7d426acb76bd69b98de62f74bde2ac0"
+    },
+    {
+      "original": "MB_2o_Examen_Parcial-checkpoint.ipynb",
+      "path": "archive/scaffolds/MB_2o_Examen_Parcial-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "d89d8f240bf69ad84858bd205df7c4c4e46df0f2e4f726420014db71baa22540",
+      "head_sha256": "d89d8f240bf69ad84858bd205df7c4c4e46df0f2e4f726420014db71baa22540",
+      "preserved_worktree_sha256": "413749ced967b44d38ed22627097603a14199b4ffe7f9215fb16688c524d02b9"
+    },
+    {
+      "original": "MB_FINALES-checkpoint.ipynb",
+      "path": "archive/scaffolds/MB_FINALES-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "d89d8f240bf69ad84858bd205df7c4c4e46df0f2e4f726420014db71baa22540",
+      "head_sha256": "d89d8f240bf69ad84858bd205df7c4c4e46df0f2e4f726420014db71baa22540",
+      "preserved_worktree_sha256": "413749ced967b44d38ed22627097603a14199b4ffe7f9215fb16688c524d02b9"
+    },
+    {
+      "original": "MOODPY ED 201-01 TEST-checkpoint.ipynb",
+      "path": "archive/scaffolds/MOODPY ED 201-01 TEST-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "188143f20ba64ead32853235735c589180056b6c7c47541744479767de696e37",
+      "head_sha256": "188143f20ba64ead32853235735c589180056b6c7c47541744479767de696e37",
+      "preserved_worktree_sha256": "7d7553ade79234c9ecd138650b4296925fbcb5cbb936f0daf3902b4a9a155f9d"
+    },
+    {
+      "original": "MOODPY MAN 101 PRECIO DE EQUILIBRIO.ipynb",
+      "path": "archive/economics/MOODPY MAN 101 PRECIO DE EQUILIBRIO.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "equilibrium"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "0fa6df69a3ae7322f8d36888d08a6b291810b6a9f3b67bab6a905dab16e8e6ae",
+      "head_sha256": "0fa6df69a3ae7322f8d36888d08a6b291810b6a9f3b67bab6a905dab16e8e6ae",
+      "preserved_worktree_sha256": "7a841a00f75fd5d531c7e250f9c7d9d3b75f6eeaa442e146b74f386076c1779a"
+    },
+    {
+      "original": "Mate Financiera 104 Plazo de Inversión-checkpoint.ipynb",
+      "path": "archive/scaffolds/Mate Financiera 104 Plazo de Inversión-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "33452e573dcc7db2b9176cc2adc8a794e7a57144ba579030a67c43695e7eb9dc",
+      "head_sha256": "33452e573dcc7db2b9176cc2adc8a794e7a57144ba579030a67c43695e7eb9dc",
+      "preserved_worktree_sha256": "5701d6c5588c4ed1d9b3f2871e6a6e497bdfec66dca9f181eb1ed404f57720f0"
+    },
+    {
+      "original": "Mate Financiera 105 Rendimiento Anual Efectivo-checkpoint.ipynb",
+      "path": "archive/scaffolds/Mate Financiera 105 Rendimiento Anual Efectivo-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "33452e573dcc7db2b9176cc2adc8a794e7a57144ba579030a67c43695e7eb9dc",
+      "head_sha256": "33452e573dcc7db2b9176cc2adc8a794e7a57144ba579030a67c43695e7eb9dc",
+      "preserved_worktree_sha256": "5701d6c5588c4ed1d9b3f2871e6a6e497bdfec66dca9f181eb1ed404f57720f0",
+      "duplicate_code_of": "archive/scaffolds/Mate Financiera 104 Plazo de Inversión-checkpoint.ipynb"
+    },
+    {
+      "original": "Mate Financiera 203 Anualidades-checkpoint.ipynb",
+      "path": "archive/scaffolds/Mate Financiera 203 Anualidades-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "188143f20ba64ead32853235735c589180056b6c7c47541744479767de696e37",
+      "head_sha256": "188143f20ba64ead32853235735c589180056b6c7c47541744479767de696e37",
+      "preserved_worktree_sha256": "7d7553ade79234c9ecd138650b4296925fbcb5cbb936f0daf3902b4a9a155f9d"
+    },
+    {
+      "original": "Mate Financiera 204 Renta-checkpoint.ipynb",
+      "path": "archive/finance/Mate Financiera 204 Renta-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "loan-payment"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "7b86258ff1a8e137950ef1dac697f69094bd853f6be081448b1103db3b9e78d9",
+      "head_sha256": "7b86258ff1a8e137950ef1dac697f69094bd853f6be081448b1103db3b9e78d9",
+      "preserved_worktree_sha256": "2ce708ee86388c21ff853a9fa350bd9eb953310e9e3c42ca9a4aa9f786eb7718"
+    },
+    {
+      "original": "Matemáticas Financieras 301 Tablas de amortización-Copy1-checkpoint.ipynb",
+      "path": "archive/finance/Matemáticas Financieras 301 Tablas de amortización-Copy1-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "amortization"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "e8cbaa0192ca31cadf6ae10be4520646282879145b681788dd741cd3e3a26883",
+      "head_sha256": "e8cbaa0192ca31cadf6ae10be4520646282879145b681788dd741cd3e3a26883",
+      "preserved_worktree_sha256": "fc26551ff67444303dfdd9855342a4b0a13eccb8d70a8e0015eb313ffcdb7d0f"
+    },
+    {
+      "original": "Ordinario_pruebaDeHipotesis-checkpoint.ipynb",
+      "path": "archive/statistics/Ordinario_pruebaDeHipotesis-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "normal-right"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "fdf034418a873b9efd1ed11e1ebffc6e1c442403e9ee6392ebbf65c29eb21d36",
+      "head_sha256": "fdf034418a873b9efd1ed11e1ebffc6e1c442403e9ee6392ebbf65c29eb21d36",
+      "preserved_worktree_sha256": "8efc1788435a3aaff22a775253124b2c3b37549161242a3c9ff07cf189b97e58"
+    },
+    {
+      "original": "P101_edo_separable-checkpoint.ipynb",
+      "path": "archive/mathematics/differential-equations/P101_edo_separable-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "separable-implicit"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "11698627d1c1015340c4e89ade7e308a8ccacba5b08f1864e6f61f544f76b285",
+      "head_sha256": "11698627d1c1015340c4e89ade7e308a8ccacba5b08f1864e6f61f544f76b285",
+      "preserved_worktree_sha256": "f27cac2c77e5ab415c40fdda78587411b92b7859a4a4ad5f30943be4294bd919"
+    },
+    {
+      "original": "P103_curva_aprendizaje-checkpoint.ipynb",
+      "path": "archive/mathematics/differential-equations/P103_curva_aprendizaje-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "exponential-growth"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "ecae5c7754c3ea6244236922ecbf8920ab423aec4b9bd96c3e5158e2f50fabde",
+      "head_sha256": "ecae5c7754c3ea6244236922ecbf8920ab423aec4b9bd96c3e5158e2f50fabde",
+      "preserved_worktree_sha256": "3e96661fb703e60820013d06ee606209101a2cacbd36f2ad9beb62b6c2fd6393"
+    },
+    {
+      "original": "P104_curva_logistica-checkpoint.ipynb",
+      "path": "archive/mathematics/differential-equations/P104_curva_logistica-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "logistic"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "7a61428bb4cb9a35581e9c7eaf2a69c98ab463c13d8430798322dc34f76c6de2",
+      "head_sha256": "7a61428bb4cb9a35581e9c7eaf2a69c98ab463c13d8430798322dc34f76c6de2",
+      "preserved_worktree_sha256": "cb1fe9f5b9f3fab11fed49253f63e40f50aff0707b3eb321f827bffda8eec238"
+    },
+    {
+      "original": "P105_ejemplo_exacta-checkpoint.ipynb",
+      "path": "archive/mathematics/differential-equations/P105_ejemplo_exacta-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "logistic"
+      ],
+      "reason": "Despite its filename, its code duplicates the logistic generator; no exact-equation question was present.",
+      "normalized_sha256": "1648eaf1ee08160a411b089347deab5d328b5eccdbd771a159468a3904f075b6",
+      "head_sha256": "1648eaf1ee08160a411b089347deab5d328b5eccdbd771a159468a3904f075b6",
+      "preserved_worktree_sha256": "8345ee02cafe0946488891810aae079a59323411fc9fc7b53847aec1f33b0521",
+      "duplicate_code_of": "archive/mathematics/differential-equations/P104_curva_logistica-checkpoint.ipynb"
+    },
+    {
+      "original": "P203_edo2_homo-checkpoint.ipynb",
+      "path": "archive/mathematics/differential-equations/P203_edo2_homo-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "ode-homogeneous"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "971615fa18dda006bad929812772944ba248d0849c67af42951f4e3eebfc8c73",
+      "head_sha256": "971615fa18dda006bad929812772944ba248d0849c67af42951f4e3eebfc8c73",
+      "preserved_worktree_sha256": "553399f53b3549d853c4efab5ea1af7c6e60bdca6c647e74186d216c2c5e0f3c"
+    },
+    {
+      "original": "P205_edo2_ekx.ipynb",
+      "path": "archive/mathematics/differential-equations/P205_edo2_ekx.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "ode-exponential"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "fdc951f09176c14650e1eea565b5eedb1246023fd991ba901559999f7495ad1d",
+      "head_sha256": "fdc951f09176c14650e1eea565b5eedb1246023fd991ba901559999f7495ad1d",
+      "preserved_worktree_sha256": "c9b6f252e623ff0a8ebd65711ead075ba66779a816d1b2300df04640930907c1"
+    },
+    {
+      "original": "P208_ln.ipynb",
+      "path": "archive/mathematics/calculus/P208_ln.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "average-log"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "50de95a6152587ea289010d4ab135aaca7f3fe5493ae68fbca7e63cee267dde0",
+      "head_sha256": "50de95a6152587ea289010d4ab135aaca7f3fe5493ae68fbca7e63cee267dde0",
+      "preserved_worktree_sha256": "00c722128db1c00020043811145bdff32b0a8567c3a7afceee835e8e561ef8b4"
+    },
+    {
+      "original": "P209_tan.ipynb",
+      "path": "archive/mathematics/calculus/P209_tan.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "average-tan"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "4a06fc63aaaa628dc1527e444b7d3b7fd6889f35c329cd49957b4fdd86ef37a7",
+      "head_sha256": "4a06fc63aaaa628dc1527e444b7d3b7fd6889f35c329cd49957b4fdd86ef37a7",
+      "preserved_worktree_sha256": "be35d59b3a568b677d1b53c4227f6f77c96b9a42cffb4639bc0e97cb689b4d23"
+    },
+    {
+      "original": "P210_xnexp.ipynb",
+      "path": "archive/mathematics/calculus/P210_xnexp.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "average-poly-exp"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "adf13dc551381c2d1085ec7c13a4a6dd1326b1fc6a1dbb1bc963d2814a9159d9",
+      "head_sha256": "adf13dc551381c2d1085ec7c13a4a6dd1326b1fc6a1dbb1bc963d2814a9159d9",
+      "preserved_worktree_sha256": "c37c23bc9b549e3115a833d7e531430ef0235735da37de921ed4e0ddaa59cf08"
+    },
+    {
+      "original": "P212_ecos.ipynb",
+      "path": "archive/mathematics/calculus/P212_ecos.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "average-exp-cos"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "5fbdd91ca25c442cdd17c002d828dce23ac0a2a5108d021fc828460cc8c329c7",
+      "head_sha256": "5fbdd91ca25c442cdd17c002d828dce23ac0a2a5108d021fc828460cc8c329c7",
+      "preserved_worktree_sha256": "4e686a210a3f2260478aaa9bcbfbdd02fe734abdab1f86dc2684ba00163fddfd"
+    },
+    {
+      "original": "P301_fp_lin_nr-checkpoint.ipynb",
+      "path": "archive/mathematics/calculus/P301_fp_lin_nr-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "partial-distinct"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "c2a45b01f7e4cc042343893c2384ab776416bd5067546544662b54b3258602fe",
+      "head_sha256": "c2a45b01f7e4cc042343893c2384ab776416bd5067546544662b54b3258602fe",
+      "preserved_worktree_sha256": "d603c3bbd0cc1a9ec4aeb5e1622c108cdaead6bb7420050d98d227d09a01c9f7"
+    },
+    {
+      "original": "P301_fp_lin_nr.ipynb",
+      "path": "archive/mathematics/calculus/P301_fp_lin_nr.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "partial-distinct"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "a497ccc93523d8520f01eb32279869e0744ba3fddc759bf03df23c328982bfad",
+      "head_sha256": "a497ccc93523d8520f01eb32279869e0744ba3fddc759bf03df23c328982bfad",
+      "preserved_worktree_sha256": "ab0f54fba03a535aa72f239a8c72bef01cf10954e24d84ff8a94aff031c43607"
+    },
+    {
+      "original": "P301_sinkcosn.ipynb",
+      "path": "archive/mathematics/calculus/P301_sinkcosn.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "average-sin-cos"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "2f68be8d07f7c215f08919c50083b1c56cfe4ee7b03c14e96ebda52056d64c89",
+      "head_sha256": "2f68be8d07f7c215f08919c50083b1c56cfe4ee7b03c14e96ebda52056d64c89",
+      "preserved_worktree_sha256": "669202e3e92f8f3de42876de94eae8aa25150ae61798a2d6b50c185f6b9cf3f9"
+    },
+    {
+      "original": "P302_fp_lin_r-checkpoint.ipynb",
+      "path": "archive/mathematics/calculus/P302_fp_lin_r-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "partial-repeated"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "1c9070e79795dc90c87ebf855caa50462875b3c0dee950547542b9bfe0b1c7e8",
+      "head_sha256": "1c9070e79795dc90c87ebf855caa50462875b3c0dee950547542b9bfe0b1c7e8",
+      "preserved_worktree_sha256": "46e9146d8e7b0ccf944466946ae6339a11ba37f574ebc707cfc0aa98a0086f57"
+    },
+    {
+      "original": "P302_fp_lin_r.ipynb",
+      "path": "archive/mathematics/calculus/P302_fp_lin_r.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "partial-repeated"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "1c9070e79795dc90c87ebf855caa50462875b3c0dee950547542b9bfe0b1c7e8",
+      "head_sha256": "1c9070e79795dc90c87ebf855caa50462875b3c0dee950547542b9bfe0b1c7e8",
+      "preserved_worktree_sha256": "46e9146d8e7b0ccf944466946ae6339a11ba37f574ebc707cfc0aa98a0086f57",
+      "duplicate_code_of": "archive/mathematics/calculus/P302_fp_lin_r-checkpoint.ipynb"
+    },
+    {
+      "original": "P302_tanksecn.ipynb",
+      "path": "archive/mathematics/calculus/P302_tanksecn.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "average-tan-sec"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "fc8f22f2f024316af65488ae6b5ae993a5ae2f8aca76554c6237cda1b064bd55",
+      "head_sha256": "fc8f22f2f024316af65488ae6b5ae993a5ae2f8aca76554c6237cda1b064bd55",
+      "preserved_worktree_sha256": "7ad206fcbf22efb5ba3b9372b2cdd6131b5181fa93b20d2b4fd24b8bc614de91"
+    },
+    {
+      "original": "P303_fp_lin_nr.ipynb",
+      "path": "archive/mathematics/calculus/P303_fp_lin_nr.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "partial-distinct"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "f63878d1cfa32c84c07bb0ec54dec15569517fda7fe6d3554174e0141417eb61",
+      "head_sha256": "f63878d1cfa32c84c07bb0ec54dec15569517fda7fe6d3554174e0141417eb61",
+      "preserved_worktree_sha256": "a847ddf21a08ac4fb3f0cce0505d4c56f018b3f0e4675ea739b594d4b13bcdf6"
+    },
+    {
+      "original": "P303_fp_qi-checkpoint.ipynb",
+      "path": "archive/mathematics/calculus/P303_fp_qi-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "partial-quadratic"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "b3b6b0bbe1b5d133faceca0f7790ffbccfdfbaa6ef20098d1646693b21c74589",
+      "head_sha256": "b3b6b0bbe1b5d133faceca0f7790ffbccfdfbaa6ef20098d1646693b21c74589",
+      "preserved_worktree_sha256": "db0bcb496a286b8baa2635db0a1d316e70c08aca37342332db1db81cb767c887"
+    },
+    {
+      "original": "P303_fp_qi.ipynb",
+      "path": "archive/mathematics/calculus/P303_fp_qi.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "partial-quadratic"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "b3b6b0bbe1b5d133faceca0f7790ffbccfdfbaa6ef20098d1646693b21c74589",
+      "head_sha256": "b3b6b0bbe1b5d133faceca0f7790ffbccfdfbaa6ef20098d1646693b21c74589",
+      "preserved_worktree_sha256": "db0bcb496a286b8baa2635db0a1d316e70c08aca37342332db1db81cb767c887",
+      "duplicate_code_of": "archive/mathematics/calculus/P303_fp_qi-checkpoint.ipynb"
+    },
+    {
+      "original": "P304_fp_lin_r.ipynb",
+      "path": "archive/mathematics/calculus/P304_fp_lin_r.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "partial-repeated"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "a07f0c31f3ef74f1fce52b53d0e87677c154a8738758833348039c8c2669a595",
+      "head_sha256": "a07f0c31f3ef74f1fce52b53d0e87677c154a8738758833348039c8c2669a595",
+      "preserved_worktree_sha256": "8d84ad0906a785f97e1a4b1a98c70fb34a3e3c72d66d4274a4f4b8c3b21a0d4f"
+    },
+    {
+      "original": "P305_fp_qi.ipynb",
+      "path": "archive/mathematics/calculus/P305_fp_qi.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "partial-quadratic"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "195f9353cf67e121fce2860d65eed797824aed1f5e963eb127b60edfc2959ae3",
+      "head_sha256": "195f9353cf67e121fce2860d65eed797824aed1f5e963eb127b60edfc2959ae3",
+      "preserved_worktree_sha256": "0ea25ba4d74ad64d83af170e2f23bea528d7a22783cc49ebe87cf6c8d8199611"
+    },
+    {
+      "original": "PEP201_corr_discreta.ipynb",
+      "path": "archive/statistics/PEP201_corr_discreta.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "discrete-moments"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "613164a9f01ae66c7b095c6d00df7c5e2e3af5ac3e2292c3e4f8470df87e3ac8",
+      "head_sha256": "613164a9f01ae66c7b095c6d00df7c5e2e3af5ac3e2292c3e4f8470df87e3ac8",
+      "preserved_worktree_sha256": "20f76c112ef1b19d5332f03a22bd253b0db9541353cefb03045b1d0afa6713f0"
+    },
+    {
+      "original": "Pregunta+0.ipynb",
+      "path": "archive/scratch/Pregunta+0.ipynb",
+      "status": "scratch",
+      "recipes": [],
+      "reason": "Exploratory calculation or manual test without a complete quiz generator; preserved as a historical reference.",
+      "normalized_sha256": "e441cae632fe94923c19b75eb58ec6c7bb14e13f349e21b75e43a59c4dee2481",
+      "head_sha256": "e441cae632fe94923c19b75eb58ec6c7bb14e13f349e21b75e43a59c4dee2481",
+      "preserved_worktree_sha256": "32ab71392df97db2820747e7806239adc58abc01ccde829e86840bd72739b0ca"
+    },
+    {
+      "original": "Prueba -1.ipynb",
+      "path": "archive/scratch/Prueba -1.ipynb",
+      "status": "scratch",
+      "recipes": [],
+      "reason": "Exploratory calculation or manual test without a complete quiz generator; preserved as a historical reference.",
+      "normalized_sha256": "941635f0e41ef340cb9a192a2e8a393a8590717f95e8a97cb022341264e53a49",
+      "head_sha256": "941635f0e41ef340cb9a192a2e8a393a8590717f95e8a97cb022341264e53a49",
+      "preserved_worktree_sha256": "42e2d5d4788bc52c6c044333498232ad0bde69b33dbcce052bb3a77ff260bcba"
+    },
+    {
+      "original": "Pruebas.ipynb",
+      "path": "archive/scratch/Pruebas.ipynb",
+      "status": "scratch",
+      "recipes": [],
+      "reason": "Exploratory calculation or manual test without a complete quiz generator; preserved as a historical reference.",
+      "normalized_sha256": "90f93e0523a59f81e5e28ebae936f66089df848f3d38a464d7852e5e79e19287",
+      "head_sha256": "90f93e0523a59f81e5e28ebae936f66089df848f3d38a464d7852e5e79e19287",
+      "preserved_worktree_sha256": "0b17b598d051503717bf0fc1b76b9410c9b09c719bbbd3ed4f250157fbe2335f"
+    },
+    {
+      "original": "README.md",
+      "path": "archive/metadata/README.md",
+      "status": "metadata",
+      "recipes": [],
+      "reason": "Original one-line repository description.",
+      "normalized_sha256": "a6f2174e742d9d2171edf2a0d08fb26fd12b9069625c8211d944998df02e4dad",
+      "head_sha256": "a6f2174e742d9d2171edf2a0d08fb26fd12b9069625c8211d944998df02e4dad",
+      "preserved_worktree_sha256": "dcf0f65c7f508ca00bb43652d2bf0f88e789fcb86650d36092143a303288e8a9"
+    },
+    {
+      "original": "TEMPLATE-checkpoint.ipynb",
+      "path": "archive/scaffolds/TEMPLATE-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "55b4b247ca0e0d6d27f60f93662a4f0cc849c5d85a658e55743a73ca7f64c9a9",
+      "head_sha256": "55b4b247ca0e0d6d27f60f93662a4f0cc849c5d85a658e55743a73ca7f64c9a9",
+      "preserved_worktree_sha256": "6db5efeba73ee59dd6e5928a9f76766e370a0bf3032b12a9e7dd662695e77410"
+    },
+    {
+      "original": "TEMPLATE.ipynb",
+      "path": "archive/scaffolds/TEMPLATE.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "d09e473585082b69ea8ff6f71796cb302b6751e46cc830755e96519bf17c7152",
+      "head_sha256": "d09e473585082b69ea8ff6f71796cb302b6751e46cc830755e96519bf17c7152",
+      "preserved_worktree_sha256": "08da2a432fb590257de16266d3dee7d7e5c247e6c1e3820b440d05a2c66f3455"
+    },
+    {
+      "original": "TEST MAN 102 MAXIMIZAR GANANCIA-checkpoint.ipynb",
+      "path": "archive/scaffolds/TEST MAN 102 MAXIMIZAR GANANCIA-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "188143f20ba64ead32853235735c589180056b6c7c47541744479767de696e37",
+      "head_sha256": "188143f20ba64ead32853235735c589180056b6c7c47541744479767de696e37",
+      "preserved_worktree_sha256": "7d7553ade79234c9ecd138650b4296925fbcb5cbb936f0daf3902b4a9a155f9d"
+    },
+    {
+      "original": "TEST MOODPY 202.ipynb",
+      "path": "archive/scratch/TEST MOODPY 202.ipynb",
+      "status": "scratch",
+      "recipes": [],
+      "reason": "Exploratory calculation or manual test without a complete quiz generator; preserved as a historical reference.",
+      "normalized_sha256": "b9c744a6cb66cfd9dec1d616a63cc964465a25049bfe15a053ffac6ab230dbd3",
+      "head_sha256": "b9c744a6cb66cfd9dec1d616a63cc964465a25049bfe15a053ffac6ab230dbd3",
+      "preserved_worktree_sha256": "2060de506184c6534e12091389442147f7761e137c5dba5f59dbd02a475f63f6"
+    },
+    {
+      "original": "TEST P103 Curvas de aprensizaje-checkpoint.ipynb",
+      "path": "archive/scaffolds/TEST P103 Curvas de aprensizaje-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "d89d8f240bf69ad84858bd205df7c4c4e46df0f2e4f726420014db71baa22540",
+      "head_sha256": "d89d8f240bf69ad84858bd205df7c4c4e46df0f2e4f726420014db71baa22540",
+      "preserved_worktree_sha256": "413749ced967b44d38ed22627097603a14199b4ffe7f9215fb16688c524d02b9"
+    },
+    {
+      "original": "TEST P104 logistica-checkpoint.ipynb",
+      "path": "archive/scratch/TEST P104 logistica-checkpoint.ipynb",
+      "status": "scratch",
+      "recipes": [],
+      "reason": "Exploratory calculation or manual test without a complete quiz generator; preserved as a historical reference.",
+      "normalized_sha256": "d821e62302b1bd48f4811bf7c907538da94bee2b545f80c16508eaebe946a6e5",
+      "head_sha256": "d821e62302b1bd48f4811bf7c907538da94bee2b545f80c16508eaebe946a6e5",
+      "preserved_worktree_sha256": "e377829d3553b75e731e2885e04d6bbb53bf88d7905812a614a2a98c5cbee6bb"
+    },
+    {
+      "original": "TEST P107.ipynb",
+      "path": "archive/scratch/TEST P107.ipynb",
+      "status": "scratch",
+      "recipes": [],
+      "reason": "Exploratory calculation or manual test without a complete quiz generator; preserved as a historical reference.",
+      "normalized_sha256": "a198e913022a4ba268389da16533513230cd0c6b9274cd17af2c3d0326a6878b",
+      "head_sha256": "a198e913022a4ba268389da16533513230cd0c6b9274cd17af2c3d0326a6878b",
+      "preserved_worktree_sha256": "45adb1f468815c0fa585e7b7b87163137923c35163135d5a6845686813d2c4cc"
+    },
+    {
+      "original": "TEST P108.ipynb",
+      "path": "archive/scratch/TEST P108.ipynb",
+      "status": "scratch",
+      "recipes": [],
+      "reason": "Exploratory calculation or manual test without a complete quiz generator; preserved as a historical reference.",
+      "normalized_sha256": "b5a3339ffe99fca0d9647742dbfc01cf0552ab76f41ec8e8f9f7d5b886e97ae7",
+      "head_sha256": "b5a3339ffe99fca0d9647742dbfc01cf0552ab76f41ec8e8f9f7d5b886e97ae7",
+      "preserved_worktree_sha256": "aceda167c740fbad39601924dadd375d2ec02323da4d54bdd5d0aa5b54b42ad1"
+    },
+    {
+      "original": "TEST_P204_polinomial-checkpoint.ipynb",
+      "path": "archive/scaffolds/TEST_P204_polinomial-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "d89d8f240bf69ad84858bd205df7c4c4e46df0f2e4f726420014db71baa22540",
+      "head_sha256": "d89d8f240bf69ad84858bd205df7c4c4e46df0f2e4f726420014db71baa22540",
+      "preserved_worktree_sha256": "413749ced967b44d38ed22627097603a14199b4ffe7f9215fb16688c524d02b9"
+    },
+    {
+      "original": "TEST_P205-checkpoint.ipynb",
+      "path": "archive/scaffolds/TEST_P205-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "d89d8f240bf69ad84858bd205df7c4c4e46df0f2e4f726420014db71baa22540",
+      "head_sha256": "d89d8f240bf69ad84858bd205df7c4c4e46df0f2e4f726420014db71baa22540",
+      "preserved_worktree_sha256": "413749ced967b44d38ed22627097603a14199b4ffe7f9215fb16688c524d02b9"
+    },
+    {
+      "original": "TEST_P206-checkpoint.ipynb",
+      "path": "archive/scratch/TEST_P206-checkpoint.ipynb",
+      "status": "scratch",
+      "recipes": [],
+      "reason": "Exploratory calculation or manual test without a complete quiz generator; preserved as a historical reference.",
+      "normalized_sha256": "9cb62fbb2fbe7b01364bc6f5afc46f8d55963e9592d0c69e108ee4091e70bf7a",
+      "head_sha256": "9cb62fbb2fbe7b01364bc6f5afc46f8d55963e9592d0c69e108ee4091e70bf7a",
+      "preserved_worktree_sha256": "3050e44ae9bfa2ba135b06a17c4aad388be2d2674fc28c8b243e7f8477597b27"
+    },
+    {
+      "original": "TEST_P206_edo2_sinoidal-checkpoint.ipynb",
+      "path": "archive/scaffolds/TEST_P206_edo2_sinoidal-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "d89d8f240bf69ad84858bd205df7c4c4e46df0f2e4f726420014db71baa22540",
+      "head_sha256": "d89d8f240bf69ad84858bd205df7c4c4e46df0f2e4f726420014db71baa22540",
+      "preserved_worktree_sha256": "413749ced967b44d38ed22627097603a14199b4ffe7f9215fb16688c524d02b9"
+    },
+    {
+      "original": "TEST_P207_sinoidal-checkpoint.ipynb",
+      "path": "archive/scaffolds/TEST_P207_sinoidal-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "d89d8f240bf69ad84858bd205df7c4c4e46df0f2e4f726420014db71baa22540",
+      "head_sha256": "d89d8f240bf69ad84858bd205df7c4c4e46df0f2e4f726420014db71baa22540",
+      "preserved_worktree_sha256": "413749ced967b44d38ed22627097603a14199b4ffe7f9215fb16688c524d02b9"
+    },
+    {
+      "original": "TEST_P208-checkpoint.ipynb",
+      "path": "archive/scaffolds/TEST_P208-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "d89d8f240bf69ad84858bd205df7c4c4e46df0f2e4f726420014db71baa22540",
+      "head_sha256": "d89d8f240bf69ad84858bd205df7c4c4e46df0f2e4f726420014db71baa22540",
+      "preserved_worktree_sha256": "413749ced967b44d38ed22627097603a14199b4ffe7f9215fb16688c524d02b9"
+    },
+    {
+      "original": "TEST_P209_tan-checkpoint.ipynb",
+      "path": "archive/scaffolds/TEST_P209_tan-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "d89d8f240bf69ad84858bd205df7c4c4e46df0f2e4f726420014db71baa22540",
+      "head_sha256": "d89d8f240bf69ad84858bd205df7c4c4e46df0f2e4f726420014db71baa22540",
+      "preserved_worktree_sha256": "413749ced967b44d38ed22627097603a14199b4ffe7f9215fb16688c524d02b9"
+    },
+    {
+      "original": "TEST_P7_lineal_partes-checkpoint.ipynb",
+      "path": "archive/scaffolds/TEST_P7_lineal_partes-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "d89d8f240bf69ad84858bd205df7c4c4e46df0f2e4f726420014db71baa22540",
+      "head_sha256": "d89d8f240bf69ad84858bd205df7c4c4e46df0f2e4f726420014db71baa22540",
+      "preserved_worktree_sha256": "413749ced967b44d38ed22627097603a14199b4ffe7f9215fb16688c524d02b9"
+    },
+    {
+      "original": "TR0203 Segmentos multiples-checkpoint (Case Conflict (14)).ipynb",
+      "path": "archive/mathematics/algebra/TR0203 Segmentos multiples-checkpoint (Case Conflict (14)).ipynb",
+      "status": "migrated",
+      "recipes": [
+        "proportional-segments"
+      ],
+      "reason": "Proportional partitioning implemented with strictly positive weights and numerical answers; original kept for provenance.",
+      "normalized_sha256": "f399b199cdfdacb6520bfc910bfc535483997fcdfcebb4ea5ff86dfe3f580963",
+      "head_sha256": "f399b199cdfdacb6520bfc910bfc535483997fcdfcebb4ea5ff86dfe3f580963",
+      "preserved_worktree_sha256": "40524dcacc0881e1205dfb78338312b0dee4104a5f6dcd5b4282680795e7a194"
+    },
+    {
+      "original": "TR0203 Segmentos multiples-checkpoint (Case Conflict (16)).ipynb",
+      "path": "archive/mathematics/algebra/TR0203 Segmentos multiples-checkpoint (Case Conflict (16)).ipynb",
+      "status": "migrated",
+      "recipes": [
+        "proportional-segments"
+      ],
+      "reason": "Proportional partitioning implemented with strictly positive weights and numerical answers; original kept for provenance.",
+      "normalized_sha256": "75b21736347b33847703b82042d5cdf1716e3a1cd506716cf6e6817aa81979d6",
+      "head_sha256": "75b21736347b33847703b82042d5cdf1716e3a1cd506716cf6e6817aa81979d6",
+      "preserved_worktree_sha256": "1a0a9db48f19133a1735f6a5b7578e3285a46ab696eb82c081e4420d3681a94b"
+    },
+    {
+      "original": "TR0204 Proporcion Directa-checkpoint.ipynb",
+      "path": "archive/mathematics/algebra/TR0204 Proporcion Directa-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "direct-proportion"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "2bcd79b9fa0899621412e6448ead3aa7338cb77270eb5abbf11494c8cfa66fce",
+      "head_sha256": "2bcd79b9fa0899621412e6448ead3aa7338cb77270eb5abbf11494c8cfa66fce",
+      "preserved_worktree_sha256": "33b81c9f2deeac0efa958f7e85d23e6a3594e5d501805101f1e9295207253b0c"
+    },
+    {
+      "original": "Test 203-checkpoint.ipynb",
+      "path": "archive/scaffolds/Test 203-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "188143f20ba64ead32853235735c589180056b6c7c47541744479767de696e37",
+      "head_sha256": "188143f20ba64ead32853235735c589180056b6c7c47541744479767de696e37",
+      "preserved_worktree_sha256": "7d7553ade79234c9ecd138650b4296925fbcb5cbb936f0daf3902b4a9a155f9d"
+    },
+    {
+      "original": "Test 203.ipynb",
+      "path": "archive/scratch/Test 203.ipynb",
+      "status": "scratch",
+      "recipes": [],
+      "reason": "Exploratory calculation or manual test without a complete quiz generator; preserved as a historical reference.",
+      "normalized_sha256": "61403e03dbf4e137d384c1b38629c994876bbe34b7281cda69e8cabf1b597589",
+      "head_sha256": "61403e03dbf4e137d384c1b38629c994876bbe34b7281cda69e8cabf1b597589",
+      "preserved_worktree_sha256": "c7fe976099d18eea97ecdbf983b5ef928876e9da3076af90882ef109ce252525"
+    },
+    {
+      "original": "Test 204-checkpoint.ipynb",
+      "path": "archive/scaffolds/Test 204-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "188143f20ba64ead32853235735c589180056b6c7c47541744479767de696e37",
+      "head_sha256": "188143f20ba64ead32853235735c589180056b6c7c47541744479767de696e37",
+      "preserved_worktree_sha256": "7d7553ade79234c9ecd138650b4296925fbcb5cbb936f0daf3902b4a9a155f9d"
+    },
+    {
+      "original": "Untitled-Copy1-checkpoint.ipynb",
+      "path": "archive/finance/Untitled-Copy1-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "portfolio"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "a4890b7c814637b838c8601042cacdb27e018934a7525f345e845a6aa5470ec3",
+      "head_sha256": "a4890b7c814637b838c8601042cacdb27e018934a7525f345e845a6aa5470ec3",
+      "preserved_worktree_sha256": "3b47aa8ef6859933610f008819de3b624f2f8d4e34848f80beca503c76bb7860"
+    },
+    {
+      "original": "Untitled-checkpoint.ipynb",
+      "path": "archive/scaffolds/Untitled-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "188143f20ba64ead32853235735c589180056b6c7c47541744479767de696e37",
+      "head_sha256": "188143f20ba64ead32853235735c589180056b6c7c47541744479767de696e37",
+      "preserved_worktree_sha256": "7d7553ade79234c9ecd138650b4296925fbcb5cbb936f0daf3902b4a9a155f9d"
+    },
+    {
+      "original": "Untitled1-checkpoint.ipynb",
+      "path": "archive/scaffolds/Untitled1-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "d89d8f240bf69ad84858bd205df7c4c4e46df0f2e4f726420014db71baa22540",
+      "head_sha256": "d89d8f240bf69ad84858bd205df7c4c4e46df0f2e4f726420014db71baa22540",
+      "preserved_worktree_sha256": "413749ced967b44d38ed22627097603a14199b4ffe7f9215fb16688c524d02b9"
+    },
+    {
+      "original": "Valores-p (prueba de cola derecha)-Copy1-checkpoint.ipynb",
+      "path": "archive/statistics/Valores-p (prueba de cola derecha)-Copy1-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "normal-right"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "914af9fce05ab95076dd7e9d60dfd4e76211eb5e3b72124b4615b39fae80727f",
+      "head_sha256": "914af9fce05ab95076dd7e9d60dfd4e76211eb5e3b72124b4615b39fae80727f",
+      "preserved_worktree_sha256": "4ded687c46e1fc2459b903ba4ce2eeb596a377b104536186323cdc26665cb500"
+    },
+    {
+      "original": "Valores-p (prueba de cola derecha)-checkpoint.ipynb",
+      "path": "archive/statistics/Valores-p (prueba de cola derecha)-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "normal-right"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "eb646e666c1e69044b1b9f1157af267da59ca43a2b77e3f488078bb4c5777569",
+      "head_sha256": "eb646e666c1e69044b1b9f1157af267da59ca43a2b77e3f488078bb4c5777569",
+      "preserved_worktree_sha256": "012488d08a0fe7c41826e673a03beaaff905e1d4855f1f71be2c7188cc81a87c"
+    },
+    {
+      "original": "Valores-p (prueba de cola izquierda)-Copy1-checkpoint.ipynb",
+      "path": "archive/statistics/Valores-p (prueba de cola izquierda)-Copy1-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "normal-left"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "3c1798c9f407fed64ab0f50015cbeb76054904f1b8e79f4a2ed01de968721c5e",
+      "head_sha256": "3c1798c9f407fed64ab0f50015cbeb76054904f1b8e79f4a2ed01de968721c5e",
+      "preserved_worktree_sha256": "963f21a5af372374544a713aa4d9a7b56ea66500e58d10cf34c0543d226a0a06"
+    },
+    {
+      "original": "Valores-p (prueba de cola izquierda)-checkpoint.ipynb",
+      "path": "archive/statistics/Valores-p (prueba de cola izquierda)-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "normal-left"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "ba210e88f6a9329f19b63135ccb1ae2fcce1578a002488f456ab420d86fe58d8",
+      "head_sha256": "ba210e88f6a9329f19b63135ccb1ae2fcce1578a002488f456ab420d86fe58d8",
+      "preserved_worktree_sha256": "2c6b8c0049affe488d680ae4bb57bd7cde8f5d89b61e32263a4b824433ddc9b8"
+    },
+    {
+      "original": "funk_blank.ipynb",
+      "path": "archive/scratch/funk_blank.ipynb",
+      "status": "scratch",
+      "recipes": [],
+      "reason": "Exploratory calculation or manual test without a complete quiz generator; preserved as a historical reference.",
+      "normalized_sha256": "c9563494d57753423d09f4bb85accfd65f7b99039286fe3e480a74febf3fd592",
+      "head_sha256": "c9563494d57753423d09f4bb85accfd65f7b99039286fe3e480a74febf3fd592",
+      "preserved_worktree_sha256": "bf6a62de70bf5e23eb3191826dedb035885ac9de8b1b32bce3be9cccbf352c2f"
+    },
+    {
+      "original": "funk_generating-checkpoint.ipynb",
+      "path": "archive/scaffolds/funk_generating-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "afe15fbf61d4454596d11e2c38dea2ee4b32543dfb278634ea830edd5a5318cc",
+      "head_sha256": "afe15fbf61d4454596d11e2c38dea2ee4b32543dfb278634ea830edd5a5318cc",
+      "preserved_worktree_sha256": "58f76a094dc7afcbe494eae8f941748262259b183a0406c1faf362084f688147"
+    },
+    {
+      "original": "funk_notes-checkpoint.ipynb",
+      "path": "archive/scaffolds/funk_notes-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "188143f20ba64ead32853235735c589180056b6c7c47541744479767de696e37",
+      "head_sha256": "188143f20ba64ead32853235735c589180056b6c7c47541744479767de696e37",
+      "preserved_worktree_sha256": "7d7553ade79234c9ecd138650b4296925fbcb5cbb936f0daf3902b4a9a155f9d"
+    },
+    {
+      "original": "funk_template_old-checkpoint.ipynb",
+      "path": "archive/scaffolds/funk_template_old-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "2c47f71671f7d1aad4b889e02d0b645245b6087a12f7035f54620cfec743915b",
+      "head_sha256": "2c47f71671f7d1aad4b889e02d0b645245b6087a12f7035f54620cfec743915b",
+      "preserved_worktree_sha256": "4d347f29373535e270f155d34deee6253b330b240b8fa70b34ff1b3cf32ec93e"
+    },
+    {
+      "original": "funk_testing-checkpoint.ipynb",
+      "path": "archive/scaffolds/funk_testing-checkpoint.ipynb",
+      "status": "scaffold",
+      "recipes": [],
+      "reason": "No complete question content/answer field; preserved as an unfinished template, not advertised as a generator.",
+      "normalized_sha256": "188143f20ba64ead32853235735c589180056b6c7c47541744479767de696e37",
+      "head_sha256": "188143f20ba64ead32853235735c589180056b6c7c47541744479767de696e37",
+      "preserved_worktree_sha256": "7d7553ade79234c9ecd138650b4296925fbcb5cbb936f0daf3902b4a9a155f9d"
+    },
+    {
+      "original": "generoVsMaterias.ipynb",
+      "path": "archive/statistics/generoVsMaterias.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "chi-square"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "7e646e5ae15471a7a44a02be25ddf51d6fee281c3bc578054b6e88eb66a1a793",
+      "head_sha256": "7e646e5ae15471a7a44a02be25ddf51d6fee281c3bc578054b6e88eb66a1a793",
+      "preserved_worktree_sha256": "4bb6817f9150cb0a2a4181e96a62d51cbaa66e93f61651bfcffcb64146d5c291"
+    },
+    {
+      "original": "generoVsMateriasSesgado.ipynb",
+      "path": "archive/statistics/generoVsMateriasSesgado.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "chi-square-biased"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "ab82e53a2061fa1d6400097baca4f55653a2a3726cd9ce6a23e606dcf9433790",
+      "head_sha256": "ab82e53a2061fa1d6400097baca4f55653a2a3726cd9ce6a23e606dcf9433790",
+      "preserved_worktree_sha256": "06dd586cfe1f08d2815cec3d4dfc3d184698fa4630ef76aa9b31dac15cbba822"
+    },
+    {
+      "original": "matrizDeCorrelacion-Copy1.ipynb",
+      "path": "archive/statistics/matrizDeCorrelacion-Copy1.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "correlation",
+        "chi-square-biased"
+      ],
+      "reason": "Contains a Pearson helper and a duplicated biased contingency generator; both topics are implemented explicitly.",
+      "normalized_sha256": "0c82ca5c760a58de7c9ef9b108a302e6ec3e1acdd4fdd005a6617eb9274f15a1",
+      "head_sha256": "0c82ca5c760a58de7c9ef9b108a302e6ec3e1acdd4fdd005a6617eb9274f15a1",
+      "preserved_worktree_sha256": "35b1e0dc2b412684b0551a2b5ff5be7f2fa86fc22f8def331dce875e46728813"
+    },
+    {
+      "original": "pruebaDeHipotesis-ColaDerecha-Copy1-checkpoint.ipynb",
+      "path": "archive/statistics/pruebaDeHipotesis-ColaDerecha-Copy1-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "normal-left"
+      ],
+      "reason": "The stated alternative is left-tailed despite the filename; migrated with the correct normal left tail.",
+      "normalized_sha256": "7d24974017a015ed0e5efbb663c6e3560ce7c555945c2ff7e37d703783e93272",
+      "head_sha256": "7d24974017a015ed0e5efbb663c6e3560ce7c555945c2ff7e37d703783e93272",
+      "preserved_worktree_sha256": "2f26b3d648dbb9aa435209127babda93f8fb3b00cd20041612e563635586a846"
+    },
+    {
+      "original": "pruebaDeHipotesis-ColaDerecha-Copy2-checkpoint.ipynb",
+      "path": "archive/statistics/pruebaDeHipotesis-ColaDerecha-Copy2-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "normal-left"
+      ],
+      "reason": "The stated alternative is left-tailed despite the filename; migrated with the correct normal left tail.",
+      "normalized_sha256": "a85f2bedf0472f39a5fa3d6f12efa1e7f4a815927000999054cb28576095811c",
+      "head_sha256": "a85f2bedf0472f39a5fa3d6f12efa1e7f4a815927000999054cb28576095811c",
+      "preserved_worktree_sha256": "0697fa19f7a1d62b73e31bc4f37cec62bbdafc9d96c993295db351af7039795b"
+    },
+    {
+      "original": "pruebaDeHipotesis-Copy1-checkpoint.ipynb",
+      "path": "archive/statistics/pruebaDeHipotesis-Copy1-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "normal-right"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "3e56635afb7728162e4af25f647c90d22d5b22377f181ed54af964a0ea259676",
+      "head_sha256": "3e56635afb7728162e4af25f647c90d22d5b22377f181ed54af964a0ea259676",
+      "preserved_worktree_sha256": "96608490c41bb978c1869110e723a7fd9e8387412acbe76a648c966250c39187"
+    },
+    {
+      "original": "pruebaDeHipotesis-Copy2-checkpoint.ipynb",
+      "path": "archive/statistics/pruebaDeHipotesis-Copy2-checkpoint.ipynb",
+      "status": "migrated",
+      "recipes": [
+        "normal-right"
+      ],
+      "reason": "Question topic implemented with numerical/short-answer fields and mathematical tests; original kept for provenance.",
+      "normalized_sha256": "36563ef11d3b8e3bc9f50bc3c382586d9a8cd79274a88637b977618f91f6f837",
+      "head_sha256": "36563ef11d3b8e3bc9f50bc3c382586d9a8cd79274a88637b977618f91f6f837",
+      "preserved_worktree_sha256": "5205a9f290065bfd3ff96590aeaf324ecf9d9954e8b8fea82cce37ef5fd87993"
+    }
+  ]
+}
