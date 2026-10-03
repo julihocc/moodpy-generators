@@ -116,11 +116,15 @@ resonance, zero-interest loans, chi-square degrees of freedom, and normal tails.
 The containing repository's generator CI builds and tests an installed wheel on
 Python 3.8–3.14; it does not depend on executing archived notebooks.
 
-Local verification does **not** establish a successful Moodle import. Follow the
+Python tests and XML parsing do **not** establish a successful Moodle import. Follow the
 containing repository's [Moodle import checklist](../docs/moodle-import-checklist.md)
 for actual grading and interface checks. The containing repository's Moodle matrix
 is configured to test the four core recipes and all 31 migrated families on Moodle
-4.5 LTS and 5.0–5.2. Live compatibility remains unverified until those jobs pass.
+4.5 LTS and 5.0–5.2. [Recorded local Moodle tests](../docs/moodle-compat-results/2026-10-03/README.md)
+passed on all four branch snapshots with every migrated family: 101 questions and
+266 fields per version including the core recipes. Exact commits, runtime versions,
+and PHPUnit reports are retained. Browser import and visual checks remain manual;
+publishing also requires the compatibility CI jobs to pass.
 
 ## Migration decisions
 
