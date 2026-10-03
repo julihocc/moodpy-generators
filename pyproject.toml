@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "moodpy-generators"
+version = "0.1.0"
+description = "Reproducible Python recipes migrated from the MoodPy teaching notebooks"
+readme = "README.md"
+license = {file = "LICENSE.md"}
+requires-python = ">=3.8"
+dependencies = ["moodpy>=3.0.1", "sympy>=1.12,<2", "scipy>=1.7"]
+
+[project.urls]
+Repository = "https://github.com/julihocc/moodpy-generators"
+
+[project.optional-dependencies]
+test = ["nbformat>=5,<6"]
+
+[project.scripts]
+moodpy-generators = "moodpy_generators.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+moodpy_generators = ["brief.md"]
